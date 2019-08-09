@@ -1,3 +1,15 @@
+# 설치
+- git : https://git-scm.com/
+- sourcetree : https://www.sourcetreeapp.com/
+- vscode : https://code.visualstudio.com/
+
+# 혼자 공부하는 법
+- https://opentutorials.org/module/3733
+
+# 손깃
+- https://www.dropbox.com/sh/39x2r9ka2ejp6sn/AACD0JLH6s6dHgKA0ctfJkeFa?dl=0
+
+# 수련
 1. 프로젝트 폴더를 만든다.
 1. 폴더를 저장소로 지정한다. (git init)
 1. 파일을 수정한다.
